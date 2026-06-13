@@ -1,0 +1,9 @@
+12/05/2024, 20:15 - Messages and calls are end-to-end encrypted. Tap to learn more.
+12/05/2024, 20:15 - Alice: Hey, how was your day? 😊
+12/05/2024, 20:16 - Bob: Pretty good! Just got home.
+12/05/2024, 20:16 - Bob: Want to grab dinner later?
+12/05/2024, 20:18 - Alice: Sure, this is a
+multiline message that continues here.
+12/05/2024, 20:20 - Bob: <Media omitted>
+13/05/2024, 09:00 - Alice: Good morning ☀️
+13/05/2024, 09:01 - Bob: This message was deleted
