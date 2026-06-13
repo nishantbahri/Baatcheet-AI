@@ -1,0 +1,20 @@
+# Optional: run Qdrant + Ollama as services instead of local processes.
+# WRIP defaults to local on-disk Qdrant; this file is provided for convenience only.
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.9.0
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - ./data/qdrant:/qdrant/storage
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+
+volumes:
+  ollama_models:

@@ -1,0 +1,29 @@
+[paths]
+raw_chat = "data/raw/whatsapp_chat.txt"
+processed_dir = "data/processed"
+qdrant_dir = "data/qdrant"
+
+[chunking]
+gap_hours = 6        # session break threshold
+min_messages = 2     # orphan merge threshold
+max_tokens = 6000    # hard cap (nomic context = 8192)
+
+[ollama]
+base_url = "http://localhost:11434"
+embed_model = "nomic-embed-text"
+llm_model = "qwen3:8b"
+temperature = 0.1
+llm_timeout_s = 120
+
+[qdrant]
+collection = "conversations"
+vector_size = 768
+batch_size = 32
+
+[rag]
+top_k = 20              # conversations retrieved per query
+context_window = 8000   # max tokens in RAG prompt
+stream = true
+
+[analytics]
+duckdb_path = "data/processed/analytics.duckdb"

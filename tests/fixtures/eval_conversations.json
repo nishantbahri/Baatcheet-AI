@@ -1,0 +1,22 @@
+[
+  {"full_text": "Alice: I got the job!! I can't believe it!\nBob: That's amazing, I'm so proud of you!", "expected_primary_emotion": "joy"},
+  {"full_text": "Alice: You never listen to me. I'm so done with this.\nBob: Here we go again.", "expected_primary_emotion": "frustration"},
+  {"full_text": "Alice: I miss you so much. Wish you were here.\nBob: I miss you too, more than you know.", "expected_primary_emotion": "longing"},
+  {"full_text": "Alice: My grandmother passed away last night.\nBob: I'm so sorry. I'm here for you, whatever you need.", "expected_primary_emotion": "sadness"},
+  {"full_text": "Alice: Thank you for staying up with me while I was sick.\nBob: Always. You'd do the same for me.", "expected_primary_emotion": "gratitude"},
+  {"full_text": "Alice: Why didn't you tell me you were going out?\nBob: I forgot, it's not a big deal.\nAlice: It is to me.", "expected_primary_emotion": "anger"},
+  {"full_text": "Alice: Happy anniversary, my love. Three wonderful years.\nBob: Best three years of my life. Here's to many more.", "expected_primary_emotion": "love"},
+  {"full_text": "Alice: I'm really nervous about the surgery tomorrow.\nBob: It's going to be okay. I'll be right there in the waiting room.", "expected_primary_emotion": "fear"},
+  {"full_text": "Alice: Did you really forget our plans again?\nBob: I'm sorry, work has been crazy.", "expected_primary_emotion": "disappointment"},
+  {"full_text": "Alice: Look at this puppy I saw today!! So cute!\nBob: Awww we should get one!", "expected_primary_emotion": "joy"},
+  {"full_text": "Alice: I feel like we've been drifting apart lately.\nBob: I've felt it too. Can we talk tonight?", "expected_primary_emotion": "sadness"},
+  {"full_text": "Alice: You always take their side over mine.\nBob: That's not fair and you know it.", "expected_primary_emotion": "frustration"},
+  {"full_text": "Alice: I aced my exam!\nBob: Of course you did, you brilliant human. Celebration dinner on me!", "expected_primary_emotion": "pride"},
+  {"full_text": "Alice: I'm sorry for what I said yesterday. I didn't mean it.\nBob: Thank you. I forgive you. Let's move on.", "expected_primary_emotion": "remorse"},
+  {"full_text": "Alice: Can't wait for our trip next week!! I've packed already lol\nBob: Haha you're too excited, I love it.", "expected_primary_emotion": "excitement"},
+  {"full_text": "Alice: I don't know if I can keep doing this.\nBob: Doing what? Talk to me, please.", "expected_primary_emotion": "uncertainty"},
+  {"full_text": "Alice: You're the best thing that ever happened to me.\nBob: And you're mine. I love you endlessly.", "expected_primary_emotion": "love"},
+  {"full_text": "Alice: They cancelled the concert. After all that planning.\nBob: Ugh, that's so annoying. I was looking forward to it.", "expected_primary_emotion": "disappointment"},
+  {"full_text": "Alice: Just landed safely.\nBob: Thank goodness. Text me when you reach the hotel.", "expected_primary_emotion": "relief"},
+  {"full_text": "Alice: Stop ignoring my messages.\nBob: I'm busy. Leave me alone for a bit.", "expected_primary_emotion": "anger"}
+]

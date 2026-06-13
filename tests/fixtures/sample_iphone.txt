@@ -1,0 +1,6 @@
+[12/05/2024, 20:15:30] Messages and calls are end-to-end encrypted.
+[12/05/2024, 20:15:45] Alice: Hey there! How are you?
+[12/05/2024, 20:16:10] Bob: Doing well, thanks ❤️
+[12/05/2024, 20:17:00] Alice: image omitted
+[12/25/2024, 14:30:00] Bob: Merry Christmas! 🎄
+[12/25/2024, 14:31:00] Alice: You deleted this message
